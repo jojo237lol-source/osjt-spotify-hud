@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-            - run: unzip -o OSJT-v1.1.zip -d projekt
+      - run: unzip -o OSJT-v1.1.zip -d projekt
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
